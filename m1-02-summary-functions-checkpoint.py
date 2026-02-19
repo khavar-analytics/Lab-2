@@ -24,6 +24,7 @@ def resolution_min_missing(lst):
 print(resolution_min_missing(dataset))
 
 
+
 ### Task 3
 def cleaned_version(lst):
     cleaned =[]
